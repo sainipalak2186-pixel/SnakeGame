@@ -1,0 +1,31 @@
+
+body {
+    margin: 0;
+    background-color: #222;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+h1 {
+    color: lightgreen;
+}
+
+canvas {
+    background-color: black;
+    border: 3px solid white;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: lightgreen;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
